@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homework2</title>
+    <title>Homework4</title>
     <link rel="stylesheet" href="stle.css">
 </head>
 <body>
@@ -23,17 +23,17 @@
             </form>
 
                 <div class="todoInput">
-                    <input type="text" id="taskInput1" placeholder="I will wake up at 8 in the morning">
-                    <button class="button" type="submit">Delete</button><br>
+                    <input type="text" id="taskInput1" placeholder="Playing footbal with a friend for fun">
+                    <button class="button" type="submit">Done</button><br>
 
-                    <input type="text" id="taskInput2" placeholder="I will practice html for 1 hour">
-                    <button class="button2 type="submit">Delete</button><br>
+                    <input type="text" id="taskInput2" placeholder="Doing homework ">
+                    <button class="button2 type="submit">Done</button><br>
 
-                    <input type="text" id="taskInput3" placeholder="I will give time for 2hours css">
-                    <button class="button3" type="submit">Delete</button><br>
+                    <input type="text" id="taskInput3" placeholder="Having a dinner with pleasure">
+                    <button class="button3" type="submit">Done</button><br>
 
-                    <input type="text" id="taskInput4" placeholder="Then I will have breakfast">
-                    <button class="button4" type="submit">Delete</button>
+                    <input type="text" id="taskInput4" placeholder="PLaying PLaystation to kill the time">
+                    <button class="button4" type="submit">Done</button>
                 </div>
         </div>
 
@@ -53,22 +53,18 @@
         let button4 = document.querySelector(".button4")
         let btn = document.getElementById("btn")
         button.addEventListener("click", ()=>{
-            button.remove()
-            taskInput1.remove()
+            button.replaceWith("✔️")
         })
 
         button2.addEventListener("click", ()=>{
-             button2.remove()
-             taskInput2.remove()
+            button2.replaceWith("✔️")
         })
 
         button3.addEventListener("click", ()=>{
-            button3.remove()
-            taskInput3.remove()
+            button3.replaceWith("✔️")
         })
         button4.addEventListener("click", ()=>{
-            button4.remove()
-            taskInput4.remove()
+            button4.replaceWith("✔️")
         })
 
 
